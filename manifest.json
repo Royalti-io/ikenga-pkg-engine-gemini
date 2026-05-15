@@ -1,0 +1,43 @@
+{
+  "id": "com.ikenga.engine-gemini",
+  "name": "Gemini Engine",
+  "version": "0.0.1",
+  "ikenga_api": "1",
+  "kind": "engine",
+
+  "author": {
+    "name": "Royalti",
+    "key": "royalti"
+  },
+
+  "ui": {},
+
+  "permissions": {
+    "shell.execute": ["gemini"]
+  },
+
+  "engine": {
+    "agentId": "gemini",
+    "display": "Gemini",
+    "capabilities": {
+      "streaming": false,
+      "toolUse": false,
+      "thinking": false,
+      "artifacts": false,
+      "fileAttachments": false,
+      "imageInput": false,
+      "slashCommands": false,
+      "modelSwitching": false,
+      "promptCaching": false,
+      "agenticTools": false,
+      "mcp": false,
+      "sessionResume": false
+    },
+    "onboarding": {
+      "requiredVaultKeys": [],
+      "requiredEnvVars": [],
+      "authCommand": "gemini login",
+      "docsUrl": "https://github.com/royalti-io/ikenga-pkg-engine-gemini/blob/main/CONTRIBUTING.md"
+    }
+  }
+}
